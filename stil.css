@@ -150,10 +150,10 @@ address { font-style: normal; }
 .fuss { padding: 24px 0 48px; border-top: 1px solid var(--linie); text-align: center; font-size: 16px; color: var(--leise); }
 .start + .fuss, .start-fuss { border-top: 0; }
 .fuss strong { display: block; font-weight: 400; color: var(--text); }
-.lambda { width: 300px; margin: 0 auto 26px; }
-.lambda path { fill: none; stroke: var(--wein); stroke-width: 1.1; }
+.lambda { width: 104px; margin: 0 auto 22px; }
+.lambda path { fill: none; stroke: var(--wein); stroke-width: 1; }
 .lambda circle { fill: var(--grund); }
-.lambda text { fill: var(--text); font-size: 19px; text-anchor: middle; }
+.lambda text { fill: var(--text); font-size: 13px; text-anchor: middle; }
 .recht { display: flex; justify-content: center; gap: 24px; margin-top: 10px; }
 .recht a { display: inline-flex; align-items: center; min-height: 44px; color: var(--leise); text-decoration: none; }
 .recht a:hover, .recht a[aria-current] { color: var(--wein); }
