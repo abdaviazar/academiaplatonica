@@ -141,6 +141,14 @@ address { font-style: normal; }
 .kontakt .verlag { margin: 8px 0 28px; text-align: center; font-size: 17px; color: var(--leise); }
 .kontakt p + p { margin-top: 20px; }
 
+/* Plato apud posteriores */
+.zeichen { margin-top: 72px; }
+.zeichen ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; text-align: center; }
+.zeichen svg { margin: 0 auto 14px; fill: none; stroke: var(--wein); stroke-width: 1.2; }
+.zeichen li { font-size: 17px; line-height: 1.45; color: var(--leise); text-wrap: balance; }
+.zeichen b { display: block; margin-bottom: 4px; font-weight: 400; font-size: 22px; color: var(--text); }
+.zeichen figcaption { margin-top: 56px; text-align: center; font-size: 16px; font-style: italic; color: var(--leise); text-wrap: balance; }
+
 /* Fehlerseite */
 .aporia { padding: 40px 0; text-align: center; font-size: 19px; }
 .aporia h1 { margin-bottom: 24px; font-size: clamp(44px, 6vw, 64px); line-height: 1.2; }
@@ -150,10 +158,6 @@ address { font-style: normal; }
 .fuss { padding: 24px 0 48px; border-top: 1px solid var(--linie); text-align: center; font-size: 16px; color: var(--leise); }
 .start + .fuss, .start-fuss { border-top: 0; }
 .fuss strong { display: block; font-weight: 400; color: var(--text); }
-.lambda { width: 104px; margin: 0 auto 22px; }
-.lambda path { fill: none; stroke: var(--wein); stroke-width: 1; }
-.lambda circle { fill: var(--grund); }
-.lambda text { fill: var(--text); font-size: 13px; text-anchor: middle; }
 .recht { display: flex; justify-content: center; gap: 24px; margin-top: 10px; }
 .recht a { display: inline-flex; align-items: center; min-height: 44px; color: var(--leise); text-decoration: none; }
 .recht a:hover, .recht a[aria-current] { color: var(--wein); }
@@ -168,6 +172,11 @@ address { font-style: normal; }
   .akademien li:nth-child(n+5)::before { border-left: 1.25px dashed #a98793; }
   .akademien li::after { top: 13px; left: 58px; width: 13px; height: 0; border-left: 0; border-top: 1.25px solid var(--wein); }
   .akademien .ort { display: inline; }
+  .zeichen { margin-top: 56px; }
+  .zeichen ul { display: block; text-align: left; }
+  .zeichen li { display: flex; gap: 24px; text-wrap: wrap; }
+  .zeichen li + li { margin-top: 28px; }
+  .zeichen svg { flex: none; margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 @media print { .sprachen, .menue, .zeitleiste, .recht { display: none; } body { background: #fff; } }
